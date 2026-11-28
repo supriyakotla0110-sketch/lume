@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumè — A little more glow.</title>
+  <meta name="description" content="A shelf you shop by hand. Watch the formulas move, then drop them into the wire basket.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M18 24h28l-3 22a12 12 0 0 1-22 0Z' fill='none' stroke='%23c46b86' stroke-width='3'/%3E%3Cpath d='M24 24c0-8 16-8 16 0' fill='none' stroke='%23c46b86' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@340;450;560&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="shop" class="shop">
+    <header class="topbar">
+      <a class="logo" href="#shop">Lumè</a>
+      <nav>
+        <a href="#shop">Shop</a>
+        <a href="#ritual">The Ritual</a>
+        <a href="#notes">Notes</a>
+      </nav>
+      <button class="bag-btn" id="openBag" type="button" aria-label="Open basket">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M9 12h14l-1.4 11.2a4 4 0 0 1-4 3.5h-3.2a4 4 0 0 1-4-3.5Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M12 12c0-3.2 8-3.2 8 0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <span class="count" id="count" hidden>0</span>
+      </button>
+    </header>
+
+    <section class="stage" aria-label="The glow shelf">
+      <div class="arches" aria-hidden="true">
+        <div class="arch">
+          <i class="ledge"></i>
+          <i class="ledge low"></i>
+          <span class="mini" style="--h:30px;--c:#f0c3cf;left:16%;bottom:48%"></span>
+          <span class="mini" style="--h:42px;--c:#f4e2cf;left:34%;bottom:48%"></span>
+          <span class="mini" style="--h:24px;--c:#e7b3c0;left:54%;bottom:48%"></span>
+          <span class="mini" style="--h:36px;--c:#f7efe4;left:70%;bottom:48%"></span>
+          <span class="mini" style="--h:22px;--c:#e8cbb8;left:22%;bottom:24%"></span>
+          <span class="mini" style="--h:34px;--c:#f6d5de;left:44%;bottom:24%"></span>
+          <span class="mini" style="--h:28px;--c:#efe6da;left:66%;bottom:24%"></span>
+        </div>
+        <div class="arch tall">
+          <i class="ledge"></i>
+          <i class="ledge low"></i>
+          <span class="mini" style="--h:38px;--c:#f7e7dc;left:14%;bottom:46%"></span>
+          <span class="mini" style="--h:26px;--c:#eab8c6;left:30%;bottom:46%"></span>
+          <span class="mini" style="--h:46px;--c:#f3d3c0;left:46%;bottom:46%"></span>
+          <span class="mini" style="--h:30px;--c:#fff;left:64%;bottom:46%"></span>
+          <span class="mini" style="--h:22px;--c:#f0c9b4;left:78%;bottom:46%"></span>
+          <span class="mini" style="--h:28px;--c:#f8e4ea;left:24%;bottom:22%"></span>
+          <span class="mini" style="--h:36px;--c:#f7f1ea;left:46%;bottom:22%"></span>
+          <span class="mini" style="--h:24px;--c:#e8b7c4;left:68%;bottom:22%"></span>
+        </div>
+        <div class="arch">
+          <i class="ledge"></i>
+          <i class="ledge low"></i>
+          <span class="mini" style="--h:34px;--c:#f8e6dc;left:18%;bottom:48%"></span>
+          <span class="mini" style="--h:22px;--c:#f3c6d2;left:38%;bottom:48%"></span>
+          <span class="mini" style="--h:40px;--c:#efe0d2;left:56%;bottom:48%"></span>
+          <span class="mini" style="--h:28px;--c:#e7bfa8;left:74%;bottom:48%"></span>
+          <span class="mini" style="--h:26px;--c:#fff;left:28%;bottom:24%"></span>
+          <span class="mini" style="--h:32px;--c:#f6d0da;left:52%;bottom:24%"></span>
+          <span class="mini" style="--h:20px;--c:#f0d8c8;left:72%;bottom:24%"></span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">The glow edit</p>
+        <svg class="ornament" viewBox="0 0 120 24" aria-hidden="true">
+          <path d="M8 16c12-14 22-4 28 0 8-10 18-10 24 0 6-8 16-6 22 0 8-10 18-8 30 2" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <h1>A little more glow.</h1>
+      </div>
+
+      <div class="wood" aria-hidden="true"></div>
+      <div class="shelf-controls">
+        <button class="shelf-arrow" id="shelfPrev" type="button" aria-label="Show the previous products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="belt" id="belt"></div>
+        <button class="shelf-arrow" id="shelfNext" type="button" aria-label="Show the next products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="dock">
+      <div class="ritual-copy">
+        <h2>Make it your ritual.</h2>
+        <p>The shelf keeps moving. Tap a formula, or drag it, and watch it drop into the basket.</p>
+      </div>
+
+      <div class="basket-col">
+        <div class="subtotal empty" id="subtotal">$0.00</div>
+        <div class="basket-scene" id="basket">
+          <div class="basket-body" id="basketBody">
+            <svg class="basket-svg back" viewBox="0 0 240 170" aria-hidden="true">
+              <ellipse cx="120" cy="156" rx="74" ry="8" fill="rgba(120,70,80,.13)"/>
+              <g class="handle">
+                <path d="M84 70 C84 26 156 26 156 70" fill="none" stroke="#e7a0b3" stroke-width="7" stroke-linecap="round"/>
+              </g>
+              <path d="M48 68 H192 L176 140 Q120 158 64 140 Z" fill="#fff5f7"/>
+            </svg>
+            <div class="nest" id="nest"></div>
+            <svg class="basket-svg front" viewBox="0 0 240 170" aria-hidden="true">
+              <g clip-path="url(#bowl)" stroke="#e7a8b8" stroke-width="1.7" fill="none">
+                <path d="M68 68 V150 M88 68 V156 M108 68 V160 M132 68 V160 M152 68 V156 M172 68 V148"/>
+                <path d="M52 88 H188 M54 106 H186 M58 124 H182"/>
+              </g>
+              <path d="M48 68 H192 L176 140 Q120 158 64 140 Z" fill="none" stroke="#e08fa3" stroke-width="3.2" stroke-linejoin="round"/>
+              <path d="M44 68 H196" stroke="#e08fa3" stroke-width="6" stroke-linecap="round"/>
+              <ellipse cx="120" cy="68" rx="76" ry="11" fill="none" stroke="#f0b7c6" stroke-width="3"/>
+              <defs>
+                <clipPath id="bowl">
+                  <path d="M48 68 H192 L176 140 Q120 158 64 140 Z"/>
+                </clipPath>
+              </defs>
+            </svg>
+          </div>
+          <p class="drop-hint" id="dropHint">Drop products here</p>
+        </div>
+      </div>
+
+      <div class="timer-side">
+        <div class="clock" aria-label="Glow hour timer">
+          <span class="clock-label">Glow hour</span>
+          <span id="clock">03:00</span>
+        </div>
+        <button class="add-all" id="addAll" type="button">Add all to bag</button>
+      </div>
+    </section>
+  </div>
+
+  <section id="ritual" class="band">
+    <p class="eyebrow dark">How it shops</p>
+    <h2>From the shelf, into the basket.</h2>
+    <div class="steps">
+      <article>
+        <span>01</span>
+        <h3>Watch the shelf</h3>
+        <p>Formulas glide along the counter, each one resting on its own little tray.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h3>Cart it by hand</h3>
+        <p>Tap a bottle or drag it downward. It arcs through the air and lands in the wire basket.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h3>Read the receipt</h3>
+        <p>Open the basket for a beauty receipt. This checkout is a demo — nothing is charged.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="notes" class="band notes-band">
+    <p class="eyebrow dark">Notes</p>
+    <h2>A quieter kind of cart.</h2>
+    <div class="steps">
+      <article>
+        <h3>Soft light, real motion</h3>
+        <p>The counter is the shop window. Products stay in motion until you choose one.</p>
+      </article>
+      <article>
+        <h3>The basket is the cart</h3>
+        <p>No tiny icon in the corner doing all the work. You can see every formula you gathered.</p>
+      </article>
+      <article>
+        <h3>Open any tray</h3>
+        <p>The name card under a product opens its page — scent, size, and a proper add.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="logo">Lumè</span>
+    <p>A shelf shop you cart by hand. Demo only — the pay link does not charge a card.</p>
+  </footer>
+
+  <dialog id="productDialog" class="product-dialog">
+    <button class="x" id="closeProduct" type="button" aria-label="Close product">×</button>
+    <div class="product-layout">
+      <div class="product-hero" id="detailArt"></div>
+      <div class="product-info">
+        <p class="eyebrow dark">Lumè formula</p>
+        <h2 id="detailName">Soft Melt Balm</h2>
+        <p class="rating" id="detailRating"></p>
+        <p class="price-lg" id="detailPrice">$28.00</p>
+        <p class="blurb" id="detailBlurb"></p>
+        <label class="field">
+          <span>Scent</span>
+          <select id="scentSelect"></select>
+        </label>
+        <div class="field">
+          <span>Size</span>
+          <div class="sizes" id="sizeRow"></div>
+        </div>
+        <div class="qty-row">
+          <span>Quantity</span>
+          <div class="stepper">
+            <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+            <span id="qtyVal">1</span>
+            <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+        <button class="add-btn" id="addDetail" type="button">Add to basket</button>
+      </div>
+      <div class="note-row" id="noteRow"></div>
+    </div>
+  </dialog>
+
+  <dialog id="receipt" class="receipt">
+    <button class="x" id="closeReceipt" type="button" aria-label="Close receipt">×</button>
+    <div id="receiptList">
+      <p class="eyebrow dark center">Lumè</p>
+      <h2>Beauty receipt</h2>
+      <p class="empty-receipt" id="emptyReceipt">Your basket is empty. Send something down from the shelf.</p>
+      <div id="lines"></div>
+      <div class="receipt-total" id="receiptTotal" hidden>
+        <span>Subtotal</span>
+        <strong id="receiptSum">$0.00</strong>
+      </div>
+      <button class="add-btn" id="payBtn" type="button">Pay by link</button>
+      <p class="fine">Demo checkout. No card is charged and no payment is sent.</p>
+      <button class="text-btn" id="clearBtn" type="button">Clear basket</button>
+    </div>
+    <div id="payPanel" hidden>
+      <p class="eyebrow dark center">Pay link</p>
+      <h2>Your link is ready.</h2>
+      <p class="blurb">In a real shop this would text a checkout link. Here it only marks the demo as paid.</p>
+      <p class="fake-link">lume.shop/pay/glow-hour</p>
+      <button class="add-btn" id="markPaid" type="button">Mark demo as paid</button>
+      <button class="text-btn" id="backToReceipt" type="button">Back to receipt</button>
+    </div>
+    <div id="thanksPanel" hidden>
+      <p class="eyebrow dark center">Lumè</p>
+      <h2>It’s in your ritual.</h2>
+      <p class="blurb" id="thanksCopy"></p>
+      <button class="add-btn" id="closeThanks" type="button">Back to the shelf</button>
+    </div>
+  </dialog>
+
+  <div id="live" class="sr" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
